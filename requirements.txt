@@ -1,0 +1,6 @@
+pygame-ce==2.5.8
+
+# Only for testing and building
+numpy==2.5.5
+pyinstaller==6.22.3
+pytest==9.2.0
